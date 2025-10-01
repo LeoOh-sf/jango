@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+    {% block contents %} 
+    <h1>드디어 도착했다<h1>
+    {% for menu in menus%}
+        {% comment %} <p>메뉴이름: <a href="/books/{{menu}}">{{menu}}</a></p> {% endcomment %}
+        <p>메뉴이름: <a href={% url "book:detail" menu %}>{{menu}}</a></p>
+
+        <hr>
+    {% endfor %}
+    {% endblock contents %} 
+
+
